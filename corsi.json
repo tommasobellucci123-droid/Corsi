@@ -1,26 +1,6 @@
 {
- "aggiornato": "29/11/2026",
+ "aggiornato": "30/11/2026",
  "corsi": [
-  {
-   "ente": "Talentform",
-   "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2026-11-24",
-   "fine": "2026-12-28",
-   "link": "https://www.talentform.it/formazione-professionale/amministrazione-del-personale-e-paghe-con-modulo-zucchetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3216/?occurrence=2026-11-24",
-   "id": "eb4b9c2020"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Operatore CAF e Patronato: Specialista in Pratiche per l’Immigrazione",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2026-11-24",
-   "fine": "2026-12-28",
-   "link": "https://www.talentform.it/formazione-professionale/operatore-caf-e-patronato-specialista-in-pratiche-per-limmigrazione-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3214/?occurrence=2026-11-24",
-   "id": "0031714cde"
-  },
   {
    "ente": "Talentform",
    "titolo": "Segreteria di Studio Medico",
