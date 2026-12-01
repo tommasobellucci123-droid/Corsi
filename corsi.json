@@ -1,26 +1,6 @@
 {
- "aggiornato": "30/11/2026",
+ "aggiornato": "01/12/2026",
  "corsi": [
-  {
-   "ente": "Talentform",
-   "titolo": "Segreteria di Studio Medico",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2026-11-25",
-   "fine": "2026-12-23",
-   "link": "https://www.talentform.it/formazione-professionale/segreteria-di-studio-medico-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3217/?occurrence=2026-11-25",
-   "id": "a679d35ffb"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Operatore di Patronato e CAF",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2026-11-26",
-   "fine": "2026-12-28",
-   "link": "https://www.talentform.it/formazione-professionale/operatore-di-patronato-e-caf-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3215/?occurrence=2026-11-26",
-   "id": "22e1368233"
-  },
   {
    "ente": "Challenge Network",
    "titolo": "Addetto alla segreteria di studio legale e notarile",
@@ -84,7 +64,7 @@
   {
    "ente": "Talentform",
    "titolo": "Receptionist in Hotel con Lingua Inglese",
-   "area": "Salta al contenuto",
+   "area": "Turismo",
    "modalita": "9:00",
    "inizio": "2027-01-14",
    "fine": "2027-02-25",
@@ -104,7 +84,7 @@
   {
    "ente": "Talentform",
    "titolo": "Gestione delle Risorse Umane e Recruiting 4.0",
-   "area": "Salta al contenuto",
+   "area": "HR",
    "modalita": "9:00",
    "inizio": "2027-01-22",
    "fine": "2027-03-05",
@@ -163,6 +143,26 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Operatore Agenzia Viaggi – Booking di Tour Operator con Lingua Inglese",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-02-15",
+   "fine": "2027-03-30",
+   "link": "https://www.talentform.it/formazione-professionale/operatore-agenzia-viaggi-booking-di-tour-operator-con-lingua-inglese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3236/?occurrence=2027-02-15",
+   "id": "95b2bdc335"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "HR Specialist: Dalla Selezione all’Amministrazione del Personale",
+   "area": "HR",
+   "modalita": "9:00",
+   "inizio": "2027-02-22",
+   "fine": "2027-04-06",
+   "link": "https://www.talentform.it/formazione-professionale/hr-specialist-dalla-selezione-allamministrazione-del-personale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3235/?occurrence=2027-02-22",
+   "id": "b18f05d7d4"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Video Editing e Color Correction con DaVinci Resolve",
    "area": "Salta al contenuto",
    "modalita": "9:00",
@@ -170,6 +170,16 @@
    "fine": "2027-03-26",
    "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3228/?occurrence=2027-02-22",
    "id": "0fbdd82a35"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Data Analyst con Excel e Python",
+   "area": "Informatica",
+   "modalita": "9:00",
+   "inizio": "2027-03-01",
+   "fine": "2027-04-13",
+   "link": "https://www.talentform.it/formazione-professionale/data-analyst-con-excel-e-python-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3237/?occurrence=2027-03-01",
+   "id": "93c6a4dde5"
   },
   {
    "ente": "Talentform",
