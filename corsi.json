@@ -1,5 +1,5 @@
 {
- "aggiornato": "03/12/2026",
+ "aggiornato": "04/12/2026",
  "corsi": [
   {
    "ente": "Challenge Network",
@@ -136,6 +136,36 @@
    "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
    "area": "Amministrazione",
    "modalita": "9:00",
+   "inizio": "2027-01-29",
+   "fine": "2027-03-12",
+   "link": "https://www.talentform.it/formazione-professionale/amministrazione-del-personale-e-paghe-con-modulo-zucchetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3251/?occurrence=2027-01-29",
+   "id": "c7e247312c"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "HR Specialist: Dalla Selezione all’Amministrazione del Personale",
+   "area": "HR",
+   "modalita": "9:00",
+   "inizio": "2027-02-01",
+   "fine": "2027-03-15",
+   "link": "https://www.talentform.it/formazione-professionale/hr-specialist-dalla-selezione-allamministrazione-del-personale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3243/?occurrence=2027-02-01",
+   "id": "342f9245ed"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Interior Design con CAD e Homestyler",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-02-08",
+   "fine": "2027-03-22",
+   "link": "https://www.talentform.it/formazione-professionale/interior-design-con-cad-e-homestyler-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3244/?occurrence=2027-02-08",
+   "id": "4e7a92b354"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
+   "area": "Amministrazione",
+   "modalita": "9:00",
    "inizio": "2027-02-12",
    "fine": "2027-03-26",
    "link": "https://www.talentform.it/formazione-professionale/amministrazione-del-personale-e-paghe-con-modulo-zucchetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3241/?occurrence=2027-02-12",
@@ -213,6 +243,46 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Lingua Cinese – Base",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-03-01",
+   "fine": "2027-04-12",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-cinese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3246/?occurrence=2027-03-01",
+   "id": "380138548e"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Impiegato Amministrativo Contabile",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-03-04",
+   "fine": "2027-04-16",
+   "link": "https://www.talentform.it/formazione-professionale/impiegato-amministrativo-contabile-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3245/?occurrence=2027-03-04",
+   "id": "4b3f0acdeb"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Payroll Specialist: Paghe e Contributi",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-03-10",
+   "fine": "2027-04-22",
+   "link": "https://www.talentform.it/formazione-professionale/payroll-specialist-paghe-e-contributi-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3248/?occurrence=2027-03-10",
+   "id": "aecd0e1f1b"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-03-15",
+   "fine": "2027-04-27",
+   "link": "https://www.talentform.it/formazione-professionale/amministrazione-del-personale-e-paghe-con-modulo-zucchetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3249/?occurrence=2027-03-15",
+   "id": "fc16587a14"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Impiegato Ufficio Acquisti Import Export Strumenti Digitali e Business English",
    "area": "Amministrazione",
    "modalita": "9:00",
@@ -220,6 +290,16 @@
    "fine": "2027-04-27",
    "link": "https://www.talentform.it/formazione-professionale/impiegato-ufficio-acquisti-import-export-strumenti-digitali-e-business-english-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3224/?occurrence=2027-03-15",
    "id": "85cb4ec371"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Lingua Spagnola – Base",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-03-15",
+   "fine": "2027-04-26",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-spagnola-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3247/?occurrence=2027-03-15",
+   "id": "e3576487d1"
   },
   {
    "ente": "Talentform",
@@ -260,6 +340,16 @@
    "fine": "2027-05-13",
    "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3238/?occurrence=2027-04-01",
    "id": "76263445cc"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Sistemista Informatico, Cybersecurity e AI",
+   "area": "Informatica",
+   "modalita": "9:00",
+   "inizio": "2027-04-02",
+   "fine": "2027-05-14",
+   "link": "https://www.talentform.it/formazione-professionale/sistemista-informatico-cybersecurity-e-ai-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3250/?occurrence=2027-04-02",
+   "id": "7166dff94c"
   },
   {
    "ente": "Talentform",
