@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026",
+ "aggiornato": "05/12/2026",
  "corsi": [
   {
    "ente": "Challenge Network",
@@ -83,6 +83,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Programmatore Python",
+   "area": "Informatica",
+   "modalita": "9:00",
+   "inizio": "2027-01-19",
+   "fine": "2027-03-02",
+   "link": "https://www.talentform.it/formazione-professionale/programmatore-python-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3259/?occurrence=2027-01-19",
+   "id": "fe55627fd2"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Impiegato Amministrativo Contabile",
    "area": "Amministrazione",
    "modalita": "9:00",
@@ -133,6 +143,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Operatore di Patronato e CAF",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-01-27",
+   "fine": "2027-03-10",
+   "link": "https://www.talentform.it/formazione-professionale/operatore-di-patronato-e-caf-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3257/?occurrence=2027-01-27",
+   "id": "c545191094"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
    "area": "Amministrazione",
    "modalita": "9:00",
@@ -153,6 +173,26 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Lingua Inglese – Base",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-02-02",
+   "fine": "2027-03-15",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-inglese-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3252/?occurrence=2027-02-02",
+   "id": "1c5d3c03c4"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Data Analyst con Excel e Python",
+   "area": "Informatica",
+   "modalita": "9:00",
+   "inizio": "2027-02-03",
+   "fine": "2027-03-17",
+   "link": "https://www.talentform.it/formazione-professionale/data-analyst-con-excel-e-python-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3253/?occurrence=2027-02-03",
+   "id": "9308f8d1a3"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Interior Design con CAD e Homestyler",
    "area": "Grafica",
    "modalita": "9:00",
@@ -160,6 +200,16 @@
    "fine": "2027-03-22",
    "link": "https://www.talentform.it/formazione-professionale/interior-design-con-cad-e-homestyler-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3244/?occurrence=2027-02-08",
    "id": "4e7a92b354"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Impiegato Amministrativo Contabile",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-02-09",
+   "fine": "2027-03-23",
+   "link": "https://www.talentform.it/formazione-professionale/impiegato-amministrativo-contabile-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3255/?occurrence=2027-02-09",
+   "id": "066861e3a6"
   },
   {
    "ente": "Talentform",
@@ -203,6 +253,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Lingua Tedesca – Base",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-02-15",
+   "fine": "2027-03-26",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-tedesca-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3258/?occurrence=2027-02-15",
+   "id": "a74ece5c00"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Operatore Agenzia Viaggi – Booking di Tour Operator con Lingua Inglese",
    "area": "Lingue",
    "modalita": "9:00",
@@ -233,6 +293,26 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Character Designer: Creazione di Personaggi per Videogiochi e Fumetti",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-02-23",
+   "fine": "2027-04-13",
+   "link": "https://www.talentform.it/formazione-professionale/character-designer-creazione-di-personaggi-per-videogiochi-e-fumetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3256/?occurrence=2027-02-23",
+   "id": "2bb0ab5ee7"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Grafica Editoriale",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-02-25",
+   "fine": "2027-04-09",
+   "link": "https://www.talentform.it/formazione-professionale/grafica-editoriale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3260/?occurrence=2027-02-25",
+   "id": "0320240f40"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Data Analyst con Excel e Python",
    "area": "Informatica",
    "modalita": "9:00",
@@ -253,6 +333,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Operatore di Patronato e CAF",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-03-01",
+   "fine": "2027-04-13",
+   "link": "https://www.talentform.it/formazione-professionale/operatore-di-patronato-e-caf-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3261/?occurrence=2027-03-01",
+   "id": "eff88f0d78"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Impiegato Amministrativo Contabile",
    "area": "Amministrazione",
    "modalita": "9:00",
@@ -263,6 +353,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Grafica Pubblicitaria: Creatività Digitale",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-03-10",
+   "fine": "2027-04-26",
+   "link": "https://www.talentform.it/formazione-professionale/grafica-pubblicitaria-creativita-digitale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3254/?occurrence=2027-03-10",
+   "id": "97634ad6c9"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Payroll Specialist: Paghe e Contributi",
    "area": "Amministrazione",
    "modalita": "9:00",
@@ -270,16 +370,6 @@
    "fine": "2027-04-22",
    "link": "https://www.talentform.it/formazione-professionale/payroll-specialist-paghe-e-contributi-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3248/?occurrence=2027-03-10",
    "id": "aecd0e1f1b"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-03-15",
-   "fine": "2027-04-27",
-   "link": "https://www.talentform.it/formazione-professionale/amministrazione-del-personale-e-paghe-con-modulo-zucchetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3249/?occurrence=2027-03-15",
-   "id": "fc16587a14"
   },
   {
    "ente": "Talentform",
@@ -310,16 +400,6 @@
    "fine": "2027-04-27",
    "link": "https://www.talentform.it/formazione-professionale/programmatore-in-python-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3225/?occurrence=2027-03-15",
    "id": "c11086ac80"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Segreteria di Studio Medico con Office",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-03-15",
-   "fine": "2027-04-27",
-   "link": "https://www.talentform.it/formazione-professionale/segreteria-di-studio-medico-con-office-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3230/?occurrence=2027-03-15",
-   "id": "996183fe76"
   },
   {
    "ente": "Talentform",
@@ -360,16 +440,6 @@
    "fine": "2027-05-28",
    "link": "https://www.talentform.it/formazione-professionale/grafica-editoriale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3234/?occurrence=2027-04-16",
    "id": "3cf24ecfd5"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Segreteria di Studio Medico con Office",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-04-16",
-   "fine": "2027-05-28",
-   "link": "https://www.talentform.it/formazione-professionale/segreteria-di-studio-medico-con-office-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3239/?occurrence=2027-04-16",
-   "id": "46a7209b03"
   }
  ]
 }
