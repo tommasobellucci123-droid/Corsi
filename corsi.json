@@ -1,26 +1,6 @@
 {
- "aggiornato": "06/12/2026",
+ "aggiornato": "07/12/2026",
  "corsi": [
-  {
-   "ente": "Challenge Network",
-   "titolo": "Addetto alla segreteria di studio legale e notarile",
-   "area": "Amministrativa / Segreteria",
-   "modalita": "Aula virtuale",
-   "inizio": "2026-12-01",
-   "fine": "2027-02-02",
-   "link": "https://www.challengenetwork.it/proclass/addetto-alla-segreteria-di-studio-legale-e-notarile-2/",
-   "id": "d29d6230f1"
-  },
-  {
-   "ente": "Challenge Network",
-   "titolo": "Digital & Social Media Marketing Specialist",
-   "area": "Digital / Marketing",
-   "modalita": "Aula virtuale",
-   "inizio": "2026-12-01",
-   "fine": "2027-01-28",
-   "link": "https://www.challengenetwork.it/proclass/digital-marketing/",
-   "id": "5591ef2a26"
-  },
   {
    "ente": "Challenge Network",
    "titolo": "HR Digital Recruiter",
@@ -38,8 +18,18 @@
    "modalita": "Aula virtuale",
    "inizio": "2026-12-02",
    "fine": "2027-02-03",
-   "link": "https://www.challengenetwork.it/proclass/operatore-cafpatronato/",
-   "id": "a090eaaa9b"
+   "link": "https://www.challengenetwork.it/proclass/amministrativa-segreteria/",
+   "id": "a78ac77bbe"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Impiegato Contabile Con Sap FI – CO",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-01-13",
+   "fine": "2027-02-24",
+   "link": "https://www.talentform.it/formazione-professionale/impiegato-contabile-con-sap-fi-co-corso-gratuito-id3269/?occurrence=2027-01-13",
+   "id": "ba6a21bb76"
   },
   {
    "ente": "Talentform",
@@ -70,6 +60,26 @@
    "fine": "2027-02-25",
    "link": "https://www.talentform.it/formazione-professionale/receptionist-in-hotel-con-lingua-inglese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3226/?occurrence=2027-01-14",
    "id": "156fd54397"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Operatore CAF e Patronato: Specialista in Pratiche per l’Immigrazione",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-01-15",
+   "fine": "2027-02-26",
+   "link": "https://www.talentform.it/formazione-professionale/operatore-caf-e-patronato-specialista-in-pratiche-per-limmigrazione-corso-gratuito-id3263/?occurrence=2027-01-15",
+   "id": "79b3db64ef"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Social Media Manager e Content Creator",
+   "area": "Salta al contenuto",
+   "modalita": "9:00",
+   "inizio": "2027-01-15",
+   "fine": "2027-02-26",
+   "link": "https://www.talentform.it/formazione-professionale/social-media-manager-e-content-creator-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3271/?occurrence=2027-01-15",
+   "id": "ca92fce612"
   },
   {
    "ente": "Talentform",
@@ -190,6 +200,16 @@
    "fine": "2027-03-17",
    "link": "https://www.talentform.it/formazione-professionale/data-analyst-con-excel-e-python-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3253/?occurrence=2027-02-03",
    "id": "9308f8d1a3"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Receptionist in Hotel con Lingua Inglese,",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-02-03",
+   "fine": "2027-03-17",
+   "link": "https://www.talentform.it/formazione-professionale/receptionist-in-hotel-con-lingua-inglese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3267/?occurrence=2027-02-03",
+   "id": "6160aff889"
   },
   {
    "ente": "Talentform",
@@ -343,13 +363,23 @@
   },
   {
    "ente": "Talentform",
-   "titolo": "Impiegato Amministrativo Contabile",
-   "area": "Amministrazione",
+   "titolo": "Lingua Inglese – Base",
+   "area": "Lingue",
+   "modalita": "8:00",
+   "inizio": "2027-03-02",
+   "fine": "2027-04-13",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-inglese-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3270/?occurrence=2027-03-02",
+   "id": "5b405cbd12"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Gestione delle Risorse Umane e Recruiting 4.0",
+   "area": "HR",
    "modalita": "9:00",
-   "inizio": "2027-03-04",
-   "fine": "2027-04-16",
-   "link": "https://www.talentform.it/formazione-professionale/impiegato-amministrativo-contabile-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3245/?occurrence=2027-03-04",
-   "id": "4b3f0acdeb"
+   "inizio": "2027-03-09",
+   "fine": "2027-04-21",
+   "link": "https://www.talentform.it/formazione-professionale/gestione-delle-risorse-umane-e-recruiting-4-0-corso-gratuito-online-full-time-id3262/?occurrence=2027-03-09",
+   "id": "763b8f77d6"
   },
   {
    "ente": "Talentform",
@@ -360,26 +390,6 @@
    "fine": "2027-04-26",
    "link": "https://www.talentform.it/formazione-professionale/grafica-pubblicitaria-creativita-digitale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3254/?occurrence=2027-03-10",
    "id": "97634ad6c9"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Payroll Specialist: Paghe e Contributi",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-03-10",
-   "fine": "2027-04-22",
-   "link": "https://www.talentform.it/formazione-professionale/payroll-specialist-paghe-e-contributi-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3248/?occurrence=2027-03-10",
-   "id": "aecd0e1f1b"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Impiegato Ufficio Acquisti Import Export Strumenti Digitali e Business English",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-03-15",
-   "fine": "2027-04-27",
-   "link": "https://www.talentform.it/formazione-professionale/impiegato-ufficio-acquisti-import-export-strumenti-digitali-e-business-english-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3224/?occurrence=2027-03-15",
-   "id": "85cb4ec371"
   },
   {
    "ente": "Talentform",
