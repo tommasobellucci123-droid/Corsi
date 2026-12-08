@@ -1,26 +1,6 @@
 {
- "aggiornato": "07/12/2026",
+ "aggiornato": "08/12/2026",
  "corsi": [
-  {
-   "ente": "Challenge Network",
-   "titolo": "HR Digital Recruiter",
-   "area": "HR",
-   "modalita": "Aula virtuale",
-   "inizio": "2026-12-02",
-   "fine": "2027-01-29",
-   "link": "https://www.challengenetwork.it/proclass/hr/",
-   "id": "eb08771939"
-  },
-  {
-   "ente": "Challenge Network",
-   "titolo": "Operatore CAF&Patronato",
-   "area": "Amministrativa / Segreteria",
-   "modalita": "Aula virtuale",
-   "inizio": "2026-12-02",
-   "fine": "2027-02-03",
-   "link": "https://www.challengenetwork.it/proclass/amministrativa-segreteria/",
-   "id": "a78ac77bbe"
-  },
   {
    "ente": "Talentform",
    "titolo": "Impiegato Contabile Con Sap FI – CO",
@@ -263,6 +243,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Segreteria di Studio Medico con Office,",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-02-12",
+   "fine": "2027-03-26",
+   "link": "https://www.talentform.it/formazione-professionale/segreteria-di-studio-medico-con-office-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3272/?occurrence=2027-02-12",
+   "id": "fc965a82c2"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Sviluppatore Full Stack e AI System Integrator",
    "area": "Informatica",
    "modalita": "9:00",
@@ -350,16 +340,6 @@
    "fine": "2027-04-12",
    "link": "https://www.talentform.it/formazione-professionale/lingua-cinese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3246/?occurrence=2027-03-01",
    "id": "380138548e"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Operatore di Patronato e CAF",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-03-01",
-   "fine": "2027-04-13",
-   "link": "https://www.talentform.it/formazione-professionale/operatore-di-patronato-e-caf-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3261/?occurrence=2027-03-01",
-   "id": "eff88f0d78"
   },
   {
    "ente": "Talentform",
