@@ -1,5 +1,5 @@
 {
- "aggiornato": "09/12/2026",
+ "aggiornato": "10/12/2026",
  "corsi": [
   {
    "ente": "Talentform",
@@ -75,7 +75,7 @@
    "ente": "Talentform",
    "titolo": "Lingua Giapponese – Base",
    "area": "Lingue",
-   "modalita": "9:00",
+   "modalita": "14:00",
    "inizio": "2027-01-18",
    "fine": "2027-02-24",
    "link": "https://www.talentform.it/formazione-professionale/lingua-giapponese-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-pomeridiana-id3280/?occurrence=2027-01-18",
@@ -390,6 +390,16 @@
    "fine": "2027-04-21",
    "link": "https://www.talentform.it/formazione-professionale/gestione-delle-risorse-umane-e-recruiting-4-0-corso-gratuito-online-full-time-id3262/?occurrence=2027-03-09",
    "id": "763b8f77d6"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Video Editing e Color Correction con DaVinci Resolve",
+   "area": "Foto & Video",
+   "modalita": "9:00",
+   "inizio": "2027-03-09",
+   "fine": "2027-04-13",
+   "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-id3281/?occurrence=2027-03-09",
+   "id": "32542ab178"
   },
   {
    "ente": "Talentform",
