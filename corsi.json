@@ -1,5 +1,5 @@
 {
- "aggiornato": "10/12/2026",
+ "aggiornato": "11/12/2026",
  "corsi": [
   {
    "ente": "Talentform",
@@ -20,6 +20,16 @@
    "fine": "2027-02-24",
    "link": "https://www.talentform.it/formazione-professionale/impiegato-contabile-con-sap-fi-co-corso-gratuito-id3269/?occurrence=2027-01-13",
    "id": "ba6a21bb76"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Impiegato Ufficio Acquisti Import Export Strumenti Digitali e Business English",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-01-13",
+   "fine": "2027-02-24",
+   "link": "https://www.talentform.it/formazione-professionale/impiegato-ufficio-acquisti-import-export-strumenti-digitali-e-business-english-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3282/?occurrence=2027-01-13",
+   "id": "2378e3c41d"
   },
   {
    "ente": "Talentform",
@@ -70,6 +80,16 @@
    "fine": "2027-02-26",
    "link": "https://www.talentform.it/formazione-professionale/social-media-manager-e-content-creator-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3271/?occurrence=2027-01-15",
    "id": "ca92fce612"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Lingua Araba – Base",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-01-18",
+   "fine": "2027-02-24",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-araba-base-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-frequenza-mattutina-id3283/?occurrence=2027-01-18",
+   "id": "862d15787f"
   },
   {
    "ente": "Talentform",
@@ -243,16 +263,6 @@
   },
   {
    "ente": "Talentform",
-   "titolo": "Amministrazione del Personale e Paghe con Modulo Zucchetti",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-02-12",
-   "fine": "2027-03-26",
-   "link": "https://www.talentform.it/formazione-professionale/amministrazione-del-personale-e-paghe-con-modulo-zucchetti-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3241/?occurrence=2027-02-12",
-   "id": "c1812340ea"
-  },
-  {
-   "ente": "Talentform",
    "titolo": "Grafica Pubblicitaria: Creatività Digitale",
    "area": "Grafica",
    "modalita": "9:00",
@@ -260,16 +270,6 @@
    "fine": "2027-03-26",
    "link": "https://www.talentform.it/formazione-professionale/grafica-pubblicitaria-creativita-digitale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3219/?occurrence=2027-02-12",
    "id": "7bbcd66649"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Operatore CAF e Patronato: Specialista in Pratiche per l’Immigrazione",
-   "area": "Amministrazione",
-   "modalita": "9:00",
-   "inizio": "2027-02-12",
-   "fine": "2027-03-26",
-   "link": "https://www.talentform.it/formazione-professionale/operatore-caf-e-patronato-specialista-in-pratiche-per-limmigrazione-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3222/?occurrence=2027-02-12",
-   "id": "854248e466"
   },
   {
    "ente": "Talentform",
@@ -290,16 +290,6 @@
    "fine": "2027-03-26",
    "link": "https://www.talentform.it/formazione-professionale/sviluppatore-full-stack-e-ai-system-integrator-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3223/?occurrence=2027-02-12",
    "id": "49a50f752e"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Lingua Tedesca – Base",
-   "area": "Lingue",
-   "modalita": "9:00",
-   "inizio": "2027-02-15",
-   "fine": "2027-03-26",
-   "link": "https://www.talentform.it/formazione-professionale/lingua-tedesca-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3258/?occurrence=2027-02-15",
-   "id": "a74ece5c00"
   },
   {
    "ente": "Talentform",
@@ -363,26 +353,6 @@
   },
   {
    "ente": "Talentform",
-   "titolo": "Lingua Cinese – Base",
-   "area": "Lingue",
-   "modalita": "9:00",
-   "inizio": "2027-03-01",
-   "fine": "2027-04-12",
-   "link": "https://www.talentform.it/formazione-professionale/lingua-cinese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3246/?occurrence=2027-03-01",
-   "id": "380138548e"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Lingua Inglese – Base",
-   "area": "Lingue",
-   "modalita": "9:00",
-   "inizio": "2027-03-02",
-   "fine": "2027-04-13",
-   "link": "https://www.talentform.it/formazione-professionale/lingua-inglese-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3270/?occurrence=2027-03-02",
-   "id": "5b405cbd12"
-  },
-  {
-   "ente": "Talentform",
    "titolo": "Gestione delle Risorse Umane e Recruiting 4.0",
    "area": "HR",
    "modalita": "9:00",
@@ -413,6 +383,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Impiegato Ufficio Acquisti Import Export Strumenti Digitali e Business English",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-03-15",
+   "fine": "2027-04-27",
+   "link": "https://www.talentform.it/formazione-professionale/impiegato-ufficio-acquisti-import-export-strumenti-digitali-e-business-english-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3224/?occurrence=2027-03-15",
+   "id": "85cb4ec371"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Programmatore in Python",
    "area": "Informatica",
    "modalita": "9:00",
@@ -440,16 +420,6 @@
    "fine": "2027-05-13",
    "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3238/?occurrence=2027-04-01",
    "id": "76263445cc"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Sistemista Informatico, Cybersecurity e AI",
-   "area": "Informatica",
-   "modalita": "9:00",
-   "inizio": "2027-04-02",
-   "fine": "2027-05-14",
-   "link": "https://www.talentform.it/formazione-professionale/sistemista-informatico-cybersecurity-e-ai-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3250/?occurrence=2027-04-02",
-   "id": "7166dff94c"
   },
   {
    "ente": "Talentform",
