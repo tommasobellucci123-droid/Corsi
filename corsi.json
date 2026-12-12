@@ -1,5 +1,5 @@
 {
- "aggiornato": "11/12/2026",
+ "aggiornato": "12/12/2026",
  "corsi": [
   {
    "ente": "Talentform",
@@ -10,6 +10,16 @@
    "fine": "2027-02-23",
    "link": "https://www.talentform.it/formazione-professionale/grafica-editoriale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3277/?occurrence=2027-01-12",
    "id": "f677e7ddca"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Payroll Specialist: Paghe e Contributi",
+   "area": "Amministrazione",
+   "modalita": "9:00",
+   "inizio": "2027-01-12",
+   "fine": "2027-02-23",
+   "link": "https://www.talentform.it/formazione-professionale/payroll-specialist-paghe-e-contributi-corso-gratuito-id3292/?occurrence=2027-01-12",
+   "id": "842783399f"
   },
   {
    "ente": "Talentform",
@@ -253,13 +263,23 @@
   },
   {
    "ente": "Talentform",
-   "titolo": "Impiegato Amministrativo Contabile",
-   "area": "Amministrazione",
+   "titolo": "Gestione delle Risorse Umane e Recruiting 4.0",
+   "area": "HR",
    "modalita": "9:00",
-   "inizio": "2027-02-09",
-   "fine": "2027-03-23",
-   "link": "https://www.talentform.it/formazione-professionale/impiegato-amministrativo-contabile-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3255/?occurrence=2027-02-09",
-   "id": "066861e3a6"
+   "inizio": "2027-02-12",
+   "fine": "2027-03-26",
+   "link": "https://www.talentform.it/formazione-professionale/gestione-delle-risorse-umane-e-recruiting-4-0-corso-gratuito-online-full-time-in-aula-virtuale-id3294/?occurrence=2027-02-12",
+   "id": "f70234b9f7"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Gestione delle Risorse Umane e Recruiting 4.0",
+   "area": "HR",
+   "modalita": "9:00",
+   "inizio": "2027-02-12",
+   "fine": "2027-03-26",
+   "link": "https://www.talentform.it/formazione-professionale/gestione-delle-risorse-umane-e-recruiting-4-0-corso-gratuito-online-full-time-in-aula-virtuale-id3294-2/?occurrence=2027-02-12",
+   "id": "9c4d68e3fe"
   },
   {
    "ente": "Talentform",
@@ -270,6 +290,16 @@
    "fine": "2027-03-26",
    "link": "https://www.talentform.it/formazione-professionale/grafica-pubblicitaria-creativita-digitale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3219/?occurrence=2027-02-12",
    "id": "7bbcd66649"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Graphic Designer e Content Creator con AI",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-02-12",
+   "fine": "2027-03-26",
+   "link": "https://www.talentform.it/formazione-professionale/graphic-designer-e-content-creator-con-ai-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3293/?occurrence=2027-02-12",
+   "id": "8961bf1451"
   },
   {
    "ente": "Talentform",
@@ -300,6 +330,16 @@
    "fine": "2027-03-30",
    "link": "https://www.talentform.it/formazione-professionale/operatore-agenzia-viaggi-booking-di-tour-operator-con-lingua-inglese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3236/?occurrence=2027-02-15",
    "id": "95b2bdc335"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Social Media Manager e Content Creator",
+   "area": "Marketing & Comunicazione",
+   "modalita": "9:00",
+   "inizio": "2027-02-16",
+   "fine": "2027-03-31",
+   "link": "https://www.talentform.it/formazione-professionale/social-media-manager-e-content-creator-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3295/?occurrence=2027-02-16",
+   "id": "d6cb997a55"
   },
   {
    "ente": "Talentform",
