@@ -1,5 +1,5 @@
 {
- "aggiornato": "13/12/2026",
+ "aggiornato": "14/12/2026",
  "corsi": [
   {
    "ente": "Talentform",
@@ -120,6 +120,16 @@
    "fine": "2027-02-26",
    "link": "https://www.talentform.it/formazione-professionale/lingua-inglese-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3227/?occurrence=2027-01-18",
    "id": "bcb4ae14cd"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Lingua Spagnola – Base",
+   "area": "Lingue",
+   "modalita": "9:00",
+   "inizio": "2027-01-18",
+   "fine": "2027-02-24",
+   "link": "https://www.talentform.it/formazione-professionale/lingua-spagnola-base-corso-gratuito-online-in-aula-virtuale-sincrona-frequenza-mattutina-id3301/?occurrence=2027-01-18",
+   "id": "1542f99716"
   },
   {
    "ente": "Talentform",
@@ -250,6 +260,16 @@
    "fine": "2027-03-17",
    "link": "https://www.talentform.it/formazione-professionale/receptionist-in-hotel-con-lingua-inglese-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3267/?occurrence=2027-02-03",
    "id": "6160aff889"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Event Planner: Organizzazione Eventi",
+   "area": "Marketing & Comunicazione",
+   "modalita": "9:00",
+   "inizio": "2027-02-05",
+   "fine": "2027-03-12",
+   "link": "https://www.talentform.it/formazione-professionale/event-planner-organizzazione-eventi-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3303/?occurrence=2027-02-05",
+   "id": "1b38cbb431"
   },
   {
    "ente": "Talentform",
@@ -430,16 +450,6 @@
    "fine": "2027-04-27",
    "link": "https://www.talentform.it/formazione-professionale/impiegato-ufficio-acquisti-import-export-strumenti-digitali-e-business-english-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3224/?occurrence=2027-03-15",
    "id": "85cb4ec371"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Programmatore in Python",
-   "area": "Informatica",
-   "modalita": "9:00",
-   "inizio": "2027-03-15",
-   "fine": "2027-04-27",
-   "link": "https://www.talentform.it/formazione-professionale/programmatore-in-python-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3225/?occurrence=2027-03-15",
-   "id": "c11086ac80"
   },
   {
    "ente": "Talentform",
