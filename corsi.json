@@ -223,16 +223,6 @@
   },
   {
    "ente": "Talentform",
-   "titolo": "Game Developer: Programmare Videogiochi",
-   "area": "Informatica",
-   "modalita": "9:00",
-   "inizio": "2027-01-29",
-   "fine": "2027-03-12",
-   "link": "https://www.talentform.it/formazione-professionale/game-developer-programmare-videogiochi-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3322/?occurrence=2027-01-29",
-   "id": "1a00d60eb0"
-  },
-  {
-   "ente": "Talentform",
    "titolo": "HR Specialist: Dalla Selezione all’Amministrazione del Personale",
    "area": "HR",
    "modalita": "9:00",
@@ -373,6 +363,16 @@
   },
   {
    "ente": "Talentform",
+   "titolo": "Specialista Tecnico: Help Desk Informatico",
+   "area": "Informatica",
+   "modalita": "9:00",
+   "inizio": "2027-02-15",
+   "fine": "2027-03-30",
+   "link": "https://www.talentform.it/formazione-professionale/specialista-tecnico-help-desk-informatico-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3321/?occurrence=2027-02-15",
+   "id": "d7bd30b38e"
+  },
+  {
+   "ente": "Talentform",
    "titolo": "Social Media Manager e Content Creator",
    "area": "Marketing & Comunicazione",
    "modalita": "9:00",
@@ -390,6 +390,16 @@
    "fine": "2027-04-06",
    "link": "https://www.talentform.it/formazione-professionale/hr-specialist-dalla-selezione-allamministrazione-del-personale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3235/?occurrence=2027-02-22",
    "id": "b18f05d7d4"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Interior Design con CAD e Homestyler",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-02-22",
+   "fine": "2027-03-26",
+   "link": "https://www.talentform.it/formazione-professionale/interior-design-con-cad-e-homestyler-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3327/?occurrence=2027-02-22",
+   "id": "fb8d401451"
   },
   {
    "ente": "Talentform",
@@ -420,6 +430,16 @@
    "fine": "2027-04-09",
    "link": "https://www.talentform.it/formazione-professionale/grafica-editoriale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3260/?occurrence=2027-02-25",
    "id": "0320240f40"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Garden Designer Progettazione Digitale e Modellazione 3D degli Spazi Verdi",
+   "area": "Grafica",
+   "modalita": "9:00",
+   "inizio": "2027-03-01",
+   "fine": "2027-04-13",
+   "link": "https://www.talentform.it/formazione-professionale/garden-designer-progettazione-digitale-e-modellazione-3d-degli-spazi-verdi-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3332/?occurrence=2027-03-01",
+   "id": "bf2aaf6ae3"
   },
   {
    "ente": "Talentform",
@@ -513,16 +533,6 @@
   },
   {
    "ente": "Talentform",
-   "titolo": "Interior Design con CAD e Homestyler",
-   "area": "Grafica",
-   "modalita": "9:00",
-   "inizio": "2027-03-23",
-   "fine": "2027-04-27",
-   "link": "https://www.talentform.it/formazione-professionale/interior-design-con-cad-e-homestyler-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3231/?occurrence=2027-03-23",
-   "id": "a73a092c7d"
-  },
-  {
-   "ente": "Talentform",
    "titolo": "Video Editing e Color Correction con DaVinci Resolve",
    "area": "Foto & Video",
    "modalita": "9:00",
@@ -530,16 +540,6 @@
    "fine": "2027-05-13",
    "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3238/?occurrence=2027-04-01",
    "id": "76263445cc"
-  },
-  {
-   "ente": "Talentform",
-   "titolo": "Design del Gioiello: Progettazione Tecnica e Modellazione",
-   "area": "Grafica",
-   "modalita": "9:00",
-   "inizio": "2027-04-02",
-   "fine": "2027-05-14",
-   "link": "https://www.talentform.it/formazione-professionale/design-del-gioiello-progettazione-tecnica-e-modellazione-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3320/?occurrence=2027-04-02",
-   "id": "ac3661e0ba"
   }
  ]
 }
