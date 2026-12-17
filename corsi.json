@@ -1,5 +1,5 @@
 {
- "aggiornato": "16/12/2026",
+ "aggiornato": "17/12/2026",
  "corsi": [
   {
    "ente": "Talentform",
@@ -540,6 +540,16 @@
    "fine": "2027-05-13",
    "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3238/?occurrence=2027-04-01",
    "id": "76263445cc"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Impiegato Ufficio Acquisti Import Export Strumenti Digitali e Business English",
+   "area": "Logistica",
+   "modalita": "9:00",
+   "inizio": "2027-04-15",
+   "fine": "2027-05-27",
+   "link": "https://www.talentform.it/formazione-professionale/impiegato-ufficio-acquisti-import-export-strumenti-digitali-e-business-english-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3334/?occurrence=2027-04-15",
+   "id": "d31a8e559e"
   }
  ]
 }
