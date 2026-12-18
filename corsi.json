@@ -1,5 +1,5 @@
 {
- "aggiornato": "17/12/2026",
+ "aggiornato": "18/12/2026",
  "corsi": [
   {
    "ente": "Talentform",
@@ -222,6 +222,26 @@
    "id": "c7e247312c"
   },
   {
+   "ente": "Challenge Network",
+   "titolo": "AI Marketing Specialist",
+   "area": "Digital / Marketing",
+   "modalita": "Aula virtuale",
+   "inizio": "2027-02-01",
+   "fine": "2027-03-15",
+   "link": "https://www.challengenetwork.it/proclass/digital-marketing/",
+   "id": "5591ef2a26"
+  },
+  {
+   "ente": "Challenge Network",
+   "titolo": "Event Specialist",
+   "area": "Eventi / Turismo",
+   "modalita": "Aula virtuale",
+   "inizio": "2027-02-01",
+   "fine": "2027-03-10",
+   "link": "https://www.challengenetwork.it/proclass/eventi-turismo/",
+   "id": "de589bc8fc"
+  },
+  {
    "ente": "Talentform",
    "titolo": "HR Specialist: Dalla Selezione all’Amministrazione del Personale",
    "area": "HR",
@@ -230,6 +250,26 @@
    "fine": "2027-03-15",
    "link": "https://www.talentform.it/formazione-professionale/hr-specialist-dalla-selezione-allamministrazione-del-personale-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3243/?occurrence=2027-02-01",
    "id": "342f9245ed"
+  },
+  {
+   "ente": "Challenge Network",
+   "titolo": "Europrogettazione",
+   "area": "Progettazione & Management",
+   "modalita": "Aula virtuale",
+   "inizio": "2027-02-02",
+   "fine": "2027-03-11",
+   "link": "https://www.challengenetwork.it/proclass/progettazione-management/",
+   "id": "517e001a25"
+  },
+  {
+   "ente": "Challenge Network",
+   "titolo": "Impiegato Contabile",
+   "area": "Amministrativa / Segreteria",
+   "modalita": "Aula virtuale",
+   "inizio": "2027-02-02",
+   "fine": "2027-03-16",
+   "link": "https://www.challengenetwork.it/proclass/amministrativa-segreteria/",
+   "id": "a78ac77bbe"
   },
   {
    "ente": "Talentform",
@@ -540,6 +580,16 @@
    "fine": "2027-05-13",
    "link": "https://www.talentform.it/formazione-professionale/video-editing-e-color-correction-con-davinci-resolve-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3238/?occurrence=2027-04-01",
    "id": "76263445cc"
+  },
+  {
+   "ente": "Talentform",
+   "titolo": "Social Media Manager e Content Creator",
+   "area": "Marketing & Comunicazione",
+   "modalita": "9:00",
+   "inizio": "2027-04-14",
+   "fine": "2027-05-26",
+   "link": "https://www.talentform.it/formazione-professionale/social-media-manager-e-content-creator-corso-gratuito-online-full-time-in-aula-virtuale-sincrona-id3345/?occurrence=2027-04-14",
+   "id": "f3f600ae38"
   },
   {
    "ente": "Talentform",
